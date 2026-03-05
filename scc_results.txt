@@ -1,0 +1,7 @@
+Strongly Connected Components (SCCs)
+Using Kosaraju’s Algorithm
+------------------------------------
+SCC 1: { a, c, b }
+SCC 2: { d, f, e, g, h }
+
+Time Complexity: O(V + E)
